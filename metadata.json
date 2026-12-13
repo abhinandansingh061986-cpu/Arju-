@@ -1,0 +1,6 @@
+{
+  "name": "LELO JI CAKE",
+  "description": "Har Celebration Mein Mithaas! Luxury artisan cake shop e-commerce platform with custom cake designer, order tracking, and store management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

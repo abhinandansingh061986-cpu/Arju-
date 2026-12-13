@@ -1,0 +1,63 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="favGold" x1="12" y1="8" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2BF" />
+      <stop offset="35%" stop-color="#E4BF73" />
+      <stop offset="70%" stop-color="#C9983E" />
+      <stop offset="100%" stop-color="#8C6018" />
+    </linearGradient>
+    <linearGradient id="favChocBody" x1="12" y1="34" x2="52" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6E3F38" />
+      <stop offset="45%" stop-color="#4A2925" />
+      <stop offset="100%" stop-color="#26120F" />
+    </linearGradient>
+    <linearGradient id="favChocTop" x1="14" y1="28" x2="50" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7D4B43" />
+      <stop offset="100%" stop-color="#3B1E1A" />
+    </linearGradient>
+    <linearGradient id="favCreamBody" x1="18" y1="20" x2="46" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#FFF6EA" />
+      <stop offset="100%" stop-color="#DFC4A6" />
+    </linearGradient>
+    <radialGradient id="favFlame" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0%" stop-color="#FFFDF0" />
+      <stop offset="55%" stop-color="#F2C864" />
+      <stop offset="100%" stop-color="#C28624" />
+    </radialGradient>
+  </defs>
+
+  <!-- 3D Gold Pedestal Stand -->
+  <ellipse cx="32" cy="57" rx="14" ry="3.2" fill="url(#favGold)" />
+  <path d="M28.5 50.5H35.5L37.5 56.5C34 57.5 30 57.5 26.5 56.5L28.5 50.5Z" fill="url(#favGold)" />
+  <ellipse cx="32" cy="49.2" rx="25" ry="5.5" fill="url(#favGold)" />
+  <ellipse cx="32" cy="48.2" rx="23.5" ry="4.5" fill="#F8E4AE" fill-opacity="0.45" />
+
+  <!-- Bottom Tier: 3D Dark Chocolate -->
+  <path d="M12 34.5V45.5C12 48.5 20.95 51 32 51C43.05 51 52 48.5 52 45.5V34.5H12Z" fill="url(#favChocBody)" />
+  <ellipse cx="32" cy="34.5" rx="20" ry="5" fill="url(#favChocTop)" />
+  <path d="M13 46.2C18 49 25 50.2 32 50.2C39 50.2 46 49 51 46.2" stroke="url(#favGold)" stroke-width="1.6" stroke-linecap="round" />
+
+  <!-- Golden Pearls on Bottom Tier -->
+  <circle cx="17" cy="43.5" r="1.3" fill="url(#favGold)" />
+  <circle cx="24" cy="45" r="1.4" fill="#FFF9F2" />
+  <circle cx="32" cy="45.5" r="1.5" fill="url(#favGold)" />
+  <circle cx="40" cy="45" r="1.4" fill="#FFF9F2" />
+  <circle cx="47" cy="43.5" r="1.3" fill="url(#favGold)" />
+
+  <!-- Top Tier: 3D Cream -->
+  <path d="M19 20.5V32C19 34.4 24.82 36.4 32 36.4C39.18 36.4 45 34.4 45 32V20.5H19Z" fill="url(#favCreamBody)" />
+  <ellipse cx="32" cy="20.5" rx="13" ry="3.6" fill="#FFFDF9" stroke="url(#favGold)" stroke-width="0.9" />
+
+  <!-- 3D Golden Ganache Drip -->
+  <path
+    d="M19 21.2C19 23.4 24.82 25.1 32 25.1C39.18 25.1 45 23.4 45 21.2V23.8C45 25.8 43.4 28.4 42.3 28.4C41.2 28.4 40.8 25.3 39.2 25.4C37.6 25.5 37.3 30.2 35.8 30.2C34.3 30.2 34.1 25.7 32.2 25.7C30.3 25.7 29.8 29.5 28.4 29.5C27 29.5 26.8 25.4 25 25.2C23.2 25 22.8 28.2 21.6 28.1C20.4 28 19 25.2 19 23.4V21.2Z"
+    fill="url(#favGold)"
+  />
+
+  <!-- Golden Crown / Candle Accent -->
+  <rect x="30.6" y="13.5" width="2.8" height="6.8" rx="1.2" fill="#4A2925" stroke="url(#favGold)" stroke-width="0.8" />
+  <path d="M32 4.5C32 4.5 35.5 8.5 35.5 11.1C35.5 13 33.9 14.3 32 14.3C30.1 14.3 28.5 13 28.5 11.1C28.5 8.5 32 4.5 32 4.5Z" fill="url(#favFlame)" />
+  <path d="M13 15L14 17.2L16.2 18.2L14 19.2L13 21.4L12 19.2L9.8 18.2L12 17.2L13 15Z" fill="url(#favGold)" />
+  <path d="M51 14L51.8 15.8L53.6 16.6L51.8 17.4L51 19.2L50.2 17.4L48.4 16.6L50.2 15.8L51 14Z" fill="url(#favGold)" />
+</svg>
